@@ -63,7 +63,8 @@ a {
 .btn-secondary,
 .btn-danger,
 .btn-action,
-.btn-retry {
+.btn-retry,
+.btn-page {
   font-family: inherit;
   font-size: 14px;
   border-radius: 6px;
@@ -112,6 +113,31 @@ a {
 
 .btn-danger:hover:not(:disabled) {
   background-color: #b91c1c;
+}
+
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.filter-input {
+  flex: 1 1 240px;
+  padding: 8px 12px;
+  font-size: 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background-color: #ffffff;
+}
+
+.filter-select {
+  padding: 8px 12px;
+  font-size: 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background-color: #ffffff;
+  min-width: 160px;
 }
 
 .toast {
@@ -247,6 +273,48 @@ a {
   background-color: #fef2f2;
 }
 
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.pagination-total {
+  font-size: 14px;
+  color: #4b5563;
+}
+
+.pagination-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.page-current {
+  font-size: 14px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.btn-page {
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  color: #374151;
+  padding: 6px 12px;
+}
+
+.btn-page:hover:not(:disabled) {
+  background-color: #f9fafb;
+}
+
+.btn-page:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
 .form-card {
   background-color: #ffffff;
   border: 1px solid #e5e7eb;
@@ -339,6 +407,10 @@ a {
 @media (max-width: 767px) {
   .main-container {
     padding: 16px 12px 32px;
+  }
+
+  .filter-select {
+    flex: 1 1 140px;
   }
 
   .table-wrapper {
